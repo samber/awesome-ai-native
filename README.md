@@ -122,7 +122,6 @@ Agents and AI-first editors that read, write, and run code against real reposito
 - [Cline](https://cline.bot) - Open-source autonomous coding agent that runs inside VS Code with human-in-the-loop approval.
 - [Cursor](https://cursor.com) - AI-first code editor built around whole-repo context, an agent mode, and multi-line tab completion, acquired by SpaceX.
 - [Devin](https://devin.ai) - Cognition's autonomous software engineer that takes tasks from Slack or an issue tracker, then plans, codes, tests, and opens pull requests.
-- [Devin Desktop](https://devin.ai/desktop) - Cognition's agentic IDE, formerly Windsurf, built around an agent command center for orchestrating coding agents.
 - [Gemini CLI](https://github.com/google-gemini/gemini-cli) - Google's open-source terminal agent powered by Gemini, with MCP support and a generous free tier.
 - [GitHub Copilot](https://github.com/features/copilot) - Inline completion and an agent mode that edits across files and opens pull requests, integrated across GitHub and popular IDEs.
 - [Google Antigravity](https://antigravity.google) - Agent-first development platform built around Gemini that orchestrates autonomous agents across editor, terminal, and browser.
