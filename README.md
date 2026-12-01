@@ -84,11 +84,11 @@ General-purpose conversational assistants you talk to across web, mobile, and de
 
 Agents that plan and execute multi-step tasks across your tools, often specialized to a company's workflows and grounded in private data, returning finished work rather than just answers.
 
-- [ChatGPT Agent](https://openai.com/index/introducing-chatgpt-agent) - OpenAI's agent that browses, uses tools, and completes multi-step web tasks on the user's behalf.
+- [ChatGPT Work](https://openai.com/index/chatgpt-for-your-most-ambitious-work) - OpenAI's agent, successor to ChatGPT agent mode, that gathers context across apps and files to deliver finished documents, spreadsheets, reports, and sites.
 - [Claude Cowork](https://www.anthropic.com/product/claude-cowork) - Anthropic's agent for non-coding knowledge work that runs background and scheduled tasks across shared projects and files.
 - [Dust](https://dust.tt) - Enterprise platform for building no-code AI agents grounded in company data through 100+ connectors, where teams and agents collaborate in a shared workspace.
 - [Instinct](https://instinct.com) - Personal AI agent you text or call that books travel, orders groceries, and handles errands through your connected accounts, with no app to install.
-- [Manus](https://manus.im) - General-purpose agent, whose Meta acquisition is reportedly being unwound after Chinese regulators objected, that plans, browses, writes code, and returns finished deliverables.
+- [Manus](https://manus.im) - Independent general-purpose agent, spun back out of Meta after Chinese regulators blocked the acquisition, that plans, browses, writes code, and returns finished deliverables.
 - [Meta Muse](https://ai.meta.com/muse) - Meta's proactive personal AI agent that plans and completes tasks across your apps from its own secure VM.
 - [Swiftask](https://www.swiftask.ai) - No-code platform for building and orchestrating multi-model AI agents across a company's tools, with centralized governance.
 
@@ -109,7 +109,6 @@ Models and agents that operate a real browser or desktop by reading the screen a
 - [cua](https://www.cua.ai) - Open-source infrastructure and SDK for building computer-use agents that control full desktops in sandboxes.
 - [Firecrawl](https://www.firecrawl.dev) - API that crawls and scrapes websites into clean, LLM-ready markdown and structured data.
 - [H Company](https://hcompany.ai) - Lab whose Holo models and Surfer H agent operate a real browser and desktop by reasoning, planning, and executing multi-step computer-use tasks.
-- [OpenAI Operator](https://openai.com/index/introducing-operator) - OpenAI's computer-use agent that operates a browser via screenshots and actions.
 
 ## Vibe-coding and vibe-engineering
 
@@ -123,6 +122,8 @@ Agents and AI-first editors that read, write, and run code against real reposito
 - [Cline](https://cline.bot) - Open-source autonomous coding agent that runs inside VS Code with human-in-the-loop approval.
 - [Cursor](https://cursor.com) - AI-first code editor built around whole-repo context, an agent mode, and multi-line tab completion, acquired by SpaceX.
 - [Devin](https://devin.ai) - Cognition's autonomous software engineer that takes tasks from Slack or an issue tracker, then plans, codes, tests, and opens pull requests.
+- [Devin Desktop](https://devin.ai/desktop) - Cognition's agentic IDE, formerly Windsurf, built around an agent command center for orchestrating coding agents.
+- [Factory](https://factory.ai) - Agent-native software development platform whose model-agnostic Droids plan, build, test, review, and ship code across enterprise engineering teams.
 - [Gemini CLI](https://github.com/google-gemini/gemini-cli) - Google's open-source terminal agent powered by Gemini, with MCP support and a generous free tier.
 - [GitHub Copilot](https://github.com/features/copilot) - Inline completion and an agent mode that edits across files and opens pull requests, integrated across GitHub and popular IDEs.
 - [Google Antigravity](https://antigravity.google) - Agent-first development platform built around Gemini that orchestrates autonomous agents across editor, terminal, and browser.
@@ -131,7 +132,6 @@ Agents and AI-first editors that read, write, and run code against real reposito
 - [OpenAI Codex](https://openai.com/codex) - OpenAI's coding agent spanning CLI, IDE, cloud, and web.
 - [OpenCode](https://opencode.ai) - Provider-agnostic, open-source terminal coding agent.
 - [Poolside](https://poolside.ai) - Enterprise coding assistant powered by its own foundation models, deployed inside a customer's environment and tuned on their codebases.
-- [Windsurf](https://windsurf.com) - Agentic IDE with Cascade, a multi-step coding agent that operates across files.
 - [Zed](https://zed.dev) - Collaborative editor written in Rust with first-class agent panels and multi-model support.
 
 ### Code understanding and docs
@@ -174,7 +174,6 @@ Answer engines and retrieval APIs that find, cite, and synthesize sources instea
 Notes and knowledge bases that ground AI in your own documents and surface what's relevant.
 
 - [Gemini Notebook (formerly NotebookLM)](https://notebooklm.google) - Google's research and note-taking tool that grounds answers in your uploaded sources and generates audio and video overviews.
-- [Mem](https://get.mem.ai) - Self-organizing notes app that surfaces related notes and drafts follow-ups on demand.
 - [Notion MCP](https://developers.notion.com/docs/mcp) - Notion's official MCP server that lets AI agents and assistants search, read, and update a Notion workspace.
 - [Obsidian](https://obsidian.md) - Local-first markdown knowledge base with a large plugin ecosystem for AI assistants, semantic search, and note generation.
 
@@ -198,6 +197,7 @@ AI agents that resolve customer conversations end to end across chat and messagi
 
 - [Hugo](https://hugo.ai) - Crisp's AI support agent that resolves conversations end-to-end across chat and messaging channels, connecting to live data and actions through MCP.
 - [Intercom Fin](https://www.intercom.com/fin) - AI support agent built on Intercom's messenger that answers questions and takes actions across connected systems.
+- [Sierra](https://sierra.ai) - Conversational AI agent platform that resolves customer service conversations end to end across chat, email, and voice for large enterprises.
 
 ### Sales and CRM
 
@@ -224,6 +224,7 @@ Platforms for legal research, drafting, review, and litigation analytics used in
 Clinical documentation, medical answer engines, and AI applied to drug discovery and diagnostics.
 
 - [Abridge](https://www.abridge.com) - Ambient clinical documentation used in major health systems to generate notes during patient visits.
+- [Boltz](https://boltz.bio) - Public-benefit AI lab releasing open foundation models for protein and small-molecule structure prediction, binding affinity, and molecular design.
 - [Isomorphic Labs](https://www.isomorphiclabs.com) - Alphabet/DeepMind spinout applying AI foundation models to drug discovery and molecular design.
 - [Nabla](https://www.nabla.com) - Ambient AI assistant for clinicians that writes structured notes from the consultation audio.
 - [OpenEvidence](https://www.openevidence.com) - Medical answer engine for clinicians grounded in peer-reviewed literature.
@@ -260,7 +261,6 @@ Generative design canvases that turn prompts into editable visuals, prototypes, 
 Text-to-image models and editors for creating and refining still images.
 
 - [Flux](https://blackforestlabs.ai) - Black Forest Labs' open-weight and hosted models known for photoreal prompt adherence.
-- [Imagen](https://deepmind.google/models/imagen) - Google DeepMind's text-to-image model generating high-resolution images with SynthID watermarking.
 - [Magnific](https://magnific.ai) - AI upscaler and enhancer that adds detail and reimagines images at high resolution.
 - [Midjourney](https://www.midjourney.com) - Generative image service known for a consistent aesthetic and a large creator community.
 - [Nano Banana](https://deepmind.google/models/gemini-image) - Google's Gemini-based image model line known for precise, conversational editing.
@@ -469,6 +469,7 @@ Memory layers that give agents persistent, personalized context across sessions.
 
 Tracing, testing, and monitoring to measure and debug LLM and agent behavior in production.
 
+- [Arena](https://arena.ai) - Crowdsourced evaluation platform, formerly LMArena, ranking frontier models and agents through blind head-to-head human votes.
 - [Datadog LLM Observability](https://www.datadoghq.com/product/ai/llm-observability) - End-to-end tracing, monitoring, and quality and safety evaluation for LLM and agentic applications.
 - [Giskard](https://www.giskard.ai) - Open-source testing and evaluation framework that detects hallucinations, biases, and vulnerabilities in LLM and ML systems.
 - [Helicone](https://www.helicone.ai) - Open-source LLM observability proxy and analytics.
@@ -528,7 +529,6 @@ Hands-on courses and guides for learning to build and understand LLMs from the g
 - [Claude Code Best Practices](https://www.anthropic.com/engineering/claude-code-best-practices) - Anthropic's engineering guide to agentic coding workflows and getting the most out of Claude Code.
 - [Claude Code Documentation](https://docs.claude.com/en/docs/claude-code) - Official docs for Anthropic's terminal coding agent, covering setup, workflows, hooks, MCP, and the SDK.
 - [DeepLearning.AI Short Courses](https://www.deeplearning.ai/short-courses) - Free hands-on courses on RAG, agents, evaluation, and multimodal systems.
-- [LLM101n](https://github.com/karpathy/LLM101n) - Andrej Karpathy's course building a Storyteller LLM from scratch, end to end.
 - [nanochat](https://github.com/karpathy/nanochat) - Karpathy's minimal full-stack ChatGPT-style pipeline (tokenizer, pretraining, SFT, RL, inference) in one clean codebase.
 - [Neural Networks: Zero to Hero](https://karpathy.ai/zero-to-hero.html) - Andrej Karpathy's video course that builds backprop, GPTs, and tokenizers from scratch.
 - [Stanford CS336](https://stanford-cs336.github.io) - Stanford's "Language Modeling from Scratch" course spanning tokenization, architecture, training, and systems.
