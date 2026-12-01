@@ -123,7 +123,6 @@ Agents and AI-first editors that read, write, and run code against real reposito
 - [Cursor](https://cursor.com) - AI-first code editor built around whole-repo context, an agent mode, and multi-line tab completion, acquired by SpaceX.
 - [Devin](https://devin.ai) - Cognition's autonomous software engineer that takes tasks from Slack or an issue tracker, then plans, codes, tests, and opens pull requests.
 - [Devin Desktop](https://devin.ai/desktop) - Cognition's agentic IDE, formerly Windsurf, built around an agent command center for orchestrating coding agents.
-- [Factory](https://factory.ai) - Agent-native software development platform whose model-agnostic Droids plan, build, test, review, and ship code across enterprise engineering teams.
 - [Gemini CLI](https://github.com/google-gemini/gemini-cli) - Google's open-source terminal agent powered by Gemini, with MCP support and a generous free tier.
 - [GitHub Copilot](https://github.com/features/copilot) - Inline completion and an agent mode that edits across files and opens pull requests, integrated across GitHub and popular IDEs.
 - [Google Antigravity](https://antigravity.google) - Agent-first development platform built around Gemini that orchestrates autonomous agents across editor, terminal, and browser.
@@ -197,7 +196,6 @@ AI agents that resolve customer conversations end to end across chat and messagi
 
 - [Hugo](https://hugo.ai) - Crisp's AI support agent that resolves conversations end-to-end across chat and messaging channels, connecting to live data and actions through MCP.
 - [Intercom Fin](https://www.intercom.com/fin) - AI support agent built on Intercom's messenger that answers questions and takes actions across connected systems.
-- [Sierra](https://sierra.ai) - Conversational AI agent platform that resolves customer service conversations end to end across chat, email, and voice for large enterprises.
 
 ### Sales and CRM
 
@@ -224,7 +222,6 @@ Platforms for legal research, drafting, review, and litigation analytics used in
 Clinical documentation, medical answer engines, and AI applied to drug discovery and diagnostics.
 
 - [Abridge](https://www.abridge.com) - Ambient clinical documentation used in major health systems to generate notes during patient visits.
-- [Boltz](https://boltz.bio) - Public-benefit AI lab releasing open foundation models for protein and small-molecule structure prediction, binding affinity, and molecular design.
 - [Isomorphic Labs](https://www.isomorphiclabs.com) - Alphabet/DeepMind spinout applying AI foundation models to drug discovery and molecular design.
 - [Nabla](https://www.nabla.com) - Ambient AI assistant for clinicians that writes structured notes from the consultation audio.
 - [OpenEvidence](https://www.openevidence.com) - Medical answer engine for clinicians grounded in peer-reviewed literature.
@@ -469,7 +466,6 @@ Memory layers that give agents persistent, personalized context across sessions.
 
 Tracing, testing, and monitoring to measure and debug LLM and agent behavior in production.
 
-- [Arena](https://arena.ai) - Crowdsourced evaluation platform, formerly LMArena, ranking frontier models and agents through blind head-to-head human votes.
 - [Datadog LLM Observability](https://www.datadoghq.com/product/ai/llm-observability) - End-to-end tracing, monitoring, and quality and safety evaluation for LLM and agentic applications.
 - [Giskard](https://www.giskard.ai) - Open-source testing and evaluation framework that detects hallucinations, biases, and vulnerabilities in LLM and ML systems.
 - [Helicone](https://www.helicone.ai) - Open-source LLM observability proxy and analytics.
