@@ -205,6 +205,7 @@ AI-native CRMs and outbound platforms that research prospects, enrich records, a
 - [Attio](https://attio.com) - AI-native CRM that builds pipeline views, enriches records, and runs research agents across customer data.
 - [Clay](https://www.clay.com) - Data enrichment and outbound workspace that composes dozens of providers and LLM prompts into a spreadsheet.
 - [muchbetter.ai](https://muchbetter.ai) - AI sales-coaching platform that trains field teams through voice-driven role-play simulations with virtual clients and real-time feedback.
+- [Revenue Scout](https://revenuescout.ai) - AI prospecting assistant that vets public buying-intent conversations, explains why they fit, and drafts replies for review.
 - [Unify](https://www.unifygtm.com) - Warm outbound platform that combines intent signals with AI-written sequences.
 
 ### Legal
