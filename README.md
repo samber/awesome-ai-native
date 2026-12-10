@@ -237,6 +237,7 @@ Tutors and teaching assistants that guide learners with Socratic prompting and h
 - [Khanmigo](https://www.khanmigo.ai) - Khan Academy's AI tutor that guides students through problems using Socratic prompting.
 - [MagicSchool](https://www.magicschool.ai) - AI platform for teachers that plans lessons, differentiates materials, and drafts feedback.
 - [Speak](https://www.speak.com) - AI-powered language tutor built around spoken conversation practice with real-time feedback.
+- [Unive AI](https://unive.ai/?utm_source=github&utm_medium=listing&utm_campaign=awesome-ai-native) - AI admissions tutor that reviews a US college application and proposes exact changes to grades, activities, college list and essays.
 
 ## Creative & media
 
