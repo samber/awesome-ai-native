@@ -90,6 +90,7 @@ Agents that plan and execute multi-step tasks across your tools, often specializ
 - [Instinct](https://instinct.com) - Personal AI agent you text or call that books travel, orders groceries, and handles errands through your connected accounts, with no app to install.
 - [Manus](https://manus.im) - Independent general-purpose agent, spun back out of Meta after Chinese regulators blocked the acquisition, that plans, browses, writes code, and returns finished deliverables.
 - [Meta Muse](https://ai.meta.com/muse) - Meta's proactive personal AI agent that plans and completes tasks across your apps from its own secure VM.
+- [Octuo](https://www.tutuo.ai/en/octuo) - Native macOS 15+ coordinator and unified entry point to run the agents you already use, delegating long tasks to Claude Code, Codex, MCP tools, browser, and files, with Canvas views, a visible and editable memory graph, an encrypted Secrets Vault, and an iPhone companion (iOS 18+), with plans from $20/month and 1,000 trial credits with no card required.
 - [Swiftask](https://www.swiftask.ai) - No-code platform for building and orchestrating multi-model AI agents across a company's tools, with centralized governance.
 
 ### Self-hosted personal AI agents
