@@ -412,6 +412,7 @@ Proxies sitting in front of model providers to route, meter, and govern traffic.
 
 Isolated, ephemeral environments for safely executing AI-generated code.
 
+- [Agent37](https://www.agent37.com) - Persistent cloud sandboxes and full Linux VMs for AI agents that keep files across sessions and sleep when idle.
 - [Daytona](https://www.daytona.io) - Secure, elastic infrastructure for running AI-generated code, with agent sandboxes that spin up in tens of milliseconds.
 - [E2B](https://e2b.dev) - Open-source runtime that gives AI agents isolated cloud sandboxes to execute code.
 - [Modal](https://modal.com) - Serverless Python platform offering on-demand sandboxes for running AI-generated code, model inference, and batch jobs.
