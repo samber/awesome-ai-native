@@ -56,6 +56,8 @@ See also:
   - [Vector databases and retrieval](#vector-databases-and-retrieval)
   - [Agent memory](#agent-memory)
   - [Evaluation and observability](#evaluation-and-observability)
+- [Security](#security)
+  - [Cyber defense](#cyber-defense)
 - [Learning & community](#learning--community)
   - [Newsletters and blogs](#newsletters-and-blogs)
   - [Podcasts](#podcasts)
@@ -139,6 +141,7 @@ Tools that turn a codebase into searchable docs, wikis, and answers for humans a
 - [Code Wiki](https://codewiki.google) - Google's tool that turns any GitHub repo into an interactive, always-in-sync wiki with architecture diagrams and a Gemini-powered chat.
 - [Context7](https://context7.com) - Upstash service that feeds up-to-date, version-specific library documentation into coding agents over MCP.
 - [DeepWiki](https://deepwiki.com) - Cognition's Devin-generated wikis for any public GitHub repo, with architecture diagrams, source links, and a conversational assistant.
+- [Specular](https://specularhq.ai) - Open-source tool that has coding agents derive TLA+ specifications from system code, model-check them, and reproduce any violations found in the implementation.
 - [Zread](https://zread.ai) - Generates structured guides, API docs, and code Q&A for any GitHub repo by swapping github.com for zread.ai.
 
 ### App builders
@@ -472,6 +475,18 @@ Tracing, testing, and monitoring to measure and debug LLM and agent behavior in 
 - [Langfuse](https://langfuse.com) - Open-source tracing, evals, and prompt management for LLM apps.
 - [LangSmith](https://www.langchain.com/langsmith) - Tracing, evaluation, and monitoring for LangChain and plain LLM apps.
 - [Ragas](https://github.com/explodinggradients/ragas) - Open-source evaluation framework for RAG and LLM applications, with metrics for faithfulness, answer relevance, and context precision.
+
+## Security
+
+Frontier models and agents built to find, test, and fix software vulnerabilities, often gated to vetted defenders.
+
+### Cyber defense
+
+Programs and platforms that put cyber-capable models in defenders' hands for vulnerability discovery, patching, and red teaming.
+
+- [Daybreak](https://openai.com/daybreak) - OpenAI's cybersecurity platform that pairs Codex Security with cyber-tuned models to find, validate, and fix vulnerabilities, with Red Team and Defense Factory agents.
+- [Fairwind](https://deepmind.google/fairwind-program) - Google DeepMind's gated program giving vetted defenders access to Gemini cyber models and CodeMender for automated vulnerability remediation.
+- [Project Glasswing](https://www.anthropic.com/glasswing) - Anthropic's initiative that gives vetted partners its unreleased Claude Mythos Preview model to find and fix vulnerabilities in critical software.
 
 ## Learning & community
 
