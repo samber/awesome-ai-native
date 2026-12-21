@@ -155,6 +155,7 @@ Pure vibe-coding platforms that turn a plain-language description into a working
 - [Google Stitch](https://stitch.withgoogle.com) - Gemini-powered tool that turns prompts or wireframes into high-fidelity UI plus front-end code, absorbing the former Galileo AI.
 - [Lovable](https://lovable.dev) - Prompt-to-app builder that ships full-stack web apps from a chat window.
 - [Replit Agent](https://replit.com/agent) - Browser-based agent that builds, runs, and deploys full-stack applications from natural-language prompts.
+- [Seele AI](https://www.seeles.ai) - Turns a description of game rules and controls into a playable game that can be tested and published in the browser.
 - [v0](https://v0.app) - Vercel's generative UI tool that produces production-ready React and Tailwind components.
 
 ## Knowledge work
