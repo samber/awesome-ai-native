@@ -93,6 +93,7 @@ Agents that plan and execute multi-step tasks across your tools, often specializ
 - [Manus](https://manus.im) - Independent general-purpose agent, spun back out of Meta after Chinese regulators blocked the acquisition, that plans, browses, writes code, and returns finished deliverables.
 - [Meta Muse](https://ai.meta.com/muse) - Meta's proactive personal AI agent that plans and completes tasks across your apps from its own secure VM.
 - [Swiftask](https://www.swiftask.ai) - No-code platform for building and orchestrating multi-model AI agents across a company's tools, with centralized governance.
+- [TinCan](https://tincan.rdskills-lab.com) - Free native Android agent app that runs personal agents with your own model provider, keeping MCP tools, skills, and workflows when you switch providers.
 
 ### Self-hosted personal AI agents
 
