@@ -182,6 +182,7 @@ Notes and knowledge bases that ground AI in your own documents and surface what'
 
 Assistants that record, transcribe, and summarize meetings, then draft the follow-ups.
 
+- [DictaFlow](https://dictaflow.io) - AI dictation that turns speech into edited text at the cursor, with a keystroke mode for Citrix and Remote Desktop.
 - [Fathom](https://fathom.video) - Meeting recorder that produces action items, CRM updates, and follow-up emails from a conversation.
 - [Fireflies](https://fireflies.ai) - Meeting assistant that records, transcribes, and answers questions across a team's call history.
 - [Granola](https://www.granola.ai) - Notepad that listens to your meetings and turns your rough notes into structured summaries.
