@@ -409,6 +409,7 @@ Self-hosted stacks that schedule, scale, and coordinate model serving across nod
 Proxies sitting in front of model providers to route, meter, and govern traffic.
 
 - [Edgee](https://edgee.ai) - Agent gateway that sits between coding agents and LLM providers, applying budget-driven routing, gateway-side token compression, and per-developer cost attribution across Claude Code, Codex, Cursor, and Copilot.
+- [MartLLM](https://martllm.com) - Prepaid marketplace in front of image, video, music and speech models that quotes a ceiling for each job before running it.
 - [OpenRouter](https://openrouter.ai) - Unified API and marketplace routing requests across hundreds of models and providers.
 
 ### Sandboxes
