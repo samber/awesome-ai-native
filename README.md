@@ -347,6 +347,7 @@ Models that convert documents and images into structured, machine-readable text.
 
 - [DeepSeek-OCR](https://github.com/deepseek-ai/DeepSeek-OCR) - Open-weight OCR model using optical token compression for high-throughput, low-cost document-to-Markdown conversion; runs on vLLM.
 - [Mistral OCR](https://mistral.ai/news/mistral-ocr) - Hosted OCR API with strong accuracy on complex tables and handwriting for managed, no-ops document extraction.
+- [NeuLume OCR](https://ocr.neulume.ai/en) - Vision-model OCR service that turns video hard subtitles into SRT/WebVTT and batches of up to 1,000 images into JSONL/XLSX text, exposed through a Batch OCR API and an MCP server.
 
 ## Compute & infrastructure
 
