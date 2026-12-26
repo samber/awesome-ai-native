@@ -111,6 +111,7 @@ Models and agents that operate a real browser or desktop by reading the screen a
 - [cua](https://www.cua.ai) - Open-source infrastructure and SDK for building computer-use agents that control full desktops in sandboxes.
 - [Firecrawl](https://www.firecrawl.dev) - API that crawls and scrapes websites into clean, LLM-ready markdown and structured data.
 - [H Company](https://hcompany.ai) - Lab whose Holo models and Surfer H agent operate a real browser and desktop by reasoning, planning, and executing multi-step computer-use tasks.
+- [Nothing](https://github.com/Navdeesh-Official/Nothing) - Open-source native Windows desktop AI running local GGUF models, offline Whisper speech, document Q&A, Stable Diffusion, Computer Use with sensitive-window blackout, and a loopback MCP server.
 
 ## Vibe-coding and vibe-engineering
 
