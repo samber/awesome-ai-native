@@ -35,6 +35,7 @@ See also:
   - [Design and creative](#design-and-creative)
   - [Image generation](#image-generation)
   - [Video generation](#video-generation)
+  - [3D generation](#3d-generation)
   - [Audio and music](#audio-and-music)
 - [Models & robotics](#models--robotics)
   - [Open-weight models](#open-weight-models)
@@ -277,6 +278,12 @@ Models and studios that generate and edit video, some with natively synchronized
 - [Pika](https://pika.art) - Generative video app with effects-driven editing and social sharing.
 - [Runway](https://runwayml.com) - Video model suite and editor used in film and advertising production.
 - [Veo](https://deepmind.google/models/veo) - Google DeepMind's video model producing high-resolution clips with natively generated synchronized audio.
+
+### 3D generation
+
+Single-image reconstruction tools that turn photos into textured 3D assets.
+
+- [SAM 3D](https://sam-3d.com) - Independent browser platform that reconstructs 3D objects, people, and scenes from a single image and exports GLB, OBJ, or PLY assets.
 
 ### Audio and music
 
