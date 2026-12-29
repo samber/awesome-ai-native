@@ -252,6 +252,7 @@ Generative design canvases that turn prompts into editable visuals, prototypes, 
 
 - [Claude Design](https://claude.ai/design) - Anthropic Labs tool that turns prompts into designs, prototypes, slides, and decks and can apply your team's design system.
 - [Krea](https://www.krea.ai) - Real-time generative canvas for image, video, and 3D creation.
+- [Modelfy 3D](https://modelfy.art) - Browser-based AI 3D model generator that turns photos or text prompts into clean-topology, PBR-textured 3D meshes and exports them as STL, GLB, or OBJ.
 - [Pencil](https://www.pencil.dev) - AI-native design canvas for developers that generates editable designs and production-ready code from a VS Code or Cursor integration.
 - [Photoroom](https://www.photoroom.com) - AI photo editor and product-image studio with instant background removal and generative editing.
 - [Weavy](https://weave.figma.com) - Node-based creative canvas that chains AI models for image, video, and 3D generation and editing.
