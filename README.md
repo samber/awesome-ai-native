@@ -187,6 +187,7 @@ Assistants that record, transcribe, and summarize meetings, then draft the follo
 - [Granola](https://www.granola.ai) - Notepad that listens to your meetings and turns your rough notes into structured summaries.
 - [Otter](https://otter.ai) - Live transcription and meeting summaries with a chat interface over meeting history.
 - [Plaud](https://www.plaud.ai) - Pocket voice recorder and app that transcribes calls and in-person conversations into summaries and mind maps.
+- [Speech Notes](https://speechnotes.org) - Browser-based AI speech-to-text workspace that turns live dictation, uploaded audio or video, or media links into editable, searchable notes with speaker labels, timestamps, and TXT, SRT, VTT, JSON, PDF or DOCX export.
 - [Wispr Flow](https://wisprflow.ai) - AI dictation app that turns speech into polished text in any app, powered by its own Canto speech model.
 
 ## Industry applications
