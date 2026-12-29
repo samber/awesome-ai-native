@@ -409,6 +409,7 @@ Self-hosted stacks that schedule, scale, and coordinate model serving across nod
 Proxies sitting in front of model providers to route, meter, and govern traffic.
 
 - [Edgee](https://edgee.ai) - Agent gateway that sits between coding agents and LLM providers, applying budget-driven routing, gateway-side token compression, and per-developer cost attribution across Claude Code, Codex, Cursor, and Copilot.
+- [Muart API](https://muart.ai) - Unified multimodal media API gateway and remote MCP server for image, video and audio generation models, with one key and pay-as-you-go credits.
 - [OpenRouter](https://openrouter.ai) - Unified API and marketplace routing requests across hundreds of models and providers.
 
 ### Sandboxes
