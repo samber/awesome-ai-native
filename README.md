@@ -165,6 +165,7 @@ AI-native products that help you find, organize, and act on information. Search 
 
 Answer engines and retrieval APIs that find, cite, and synthesize sources instead of returning a list of links.
 
+- [CiteRepair](https://citerepair.com) - Free AI search visibility checker that asks buyer questions across ChatGPT Search, Gemini and Google AI Overviews, shows the full answers and cited pages, and generates a publish-ready fix file for citation gaps.
 - [Claude Science](https://www.anthropic.com/news/claude-science-ai-workbench) - Anthropic research workbench for scientists, pre-configured with scientific databases, coding tools, and compute.
 - [Exa](https://exa.ai) - Neural search API designed for agents and retrieval-heavy applications rather than human browsing.
 - [Perplexity](https://www.perplexity.ai) - Answer engine that retrieves, cites, and synthesizes web sources in place of a traditional results page.
