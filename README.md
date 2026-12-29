@@ -265,6 +265,7 @@ Text-to-image models and editors for creating and refining still images.
 - [Midjourney](https://www.midjourney.com) - Generative image service known for a consistent aesthetic and a large creator community.
 - [Nano Banana](https://deepmind.google/models/gemini-image) - Google's Gemini-based image model line known for precise, conversational editing.
 - [Seelab](https://www.seelab.ai) - AI photo studio that trains custom models on your products and brand to generate on-brand product visuals.
+- [Tatany](https://tatany.app/tattoo-to-stencil) - AI tool that converts tattoo photos, sketches, and flash reference art into clean, traceable stencil linework.
 
 ### Video generation
 
