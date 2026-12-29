@@ -285,6 +285,7 @@ Speech-to-text, text-to-speech, voice cloning, and full music generation.
 - [AssemblyAI](https://www.assemblyai.com) - Speech-to-text and audio-intelligence API with transcription, diarization, and LLM-powered audio understanding.
 - [Deepgram](https://deepgram.com) - Voice AI API for fast, accurate speech-to-text and text-to-speech built for real-time agents.
 - [ElevenLabs](https://elevenlabs.io) - Voice synthesis platform covering cloning, dubbing, conversational agents, and audiobooks.
+- [Fine Voice](https://finevoice.org) - Browser-based AI voice studio for multilingual text-to-speech, consent-based voice cloning, and custom voice design.
 - [Gladia](https://www.gladia.io) - Audio infrastructure API for real-time and async speech-to-text, diarization, and translation across 100+ languages.
 - [Gradium](https://gradium.ai) - Kyutai spinout building ultra-low-latency text-to-speech, speech-to-text, and voice-cloning models for voice agents, behind a single API.
 - [Suno](https://suno.com) - Text-to-song model that generates full vocal tracks from a prompt.
