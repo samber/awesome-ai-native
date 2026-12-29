@@ -33,6 +33,7 @@ See also:
   - [Education](#education)
 - [Creative & media](#creative--media)
   - [Design and creative](#design-and-creative)
+  - [Marketing and copywriting](#marketing-and-copywriting)
   - [Image generation](#image-generation)
   - [Video generation](#video-generation)
   - [Audio and music](#audio-and-music)
@@ -255,6 +256,12 @@ Generative design canvases that turn prompts into editable visuals, prototypes, 
 - [Pencil](https://www.pencil.dev) - AI-native design canvas for developers that generates editable designs and production-ready code from a VS Code or Cursor integration.
 - [Photoroom](https://www.photoroom.com) - AI photo editor and product-image studio with instant background removal and generative editing.
 - [Weavy](https://weave.figma.com) - Node-based creative canvas that chains AI models for image, video, and 3D generation and editing.
+
+### Marketing and copywriting
+
+AI tools that write and assemble advertorials, listicles, and pre-sell pages for product advertising.
+
+- [PresellKit](https://presellkit.com) - AI advertorial and listicle builder that turns a product link or product details into an editable pre-sell page and exports it as standalone HTML you own.
 
 ### Image generation
 
