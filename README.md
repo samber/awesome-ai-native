@@ -80,6 +80,7 @@ General-purpose conversational assistants you talk to across web, mobile, and de
 - [Gemini](https://gemini.google.com) - Google's multimodal assistant integrated across Workspace, Android, and the Pixel line.
 - [Grok](https://grok.com) - xAI's assistant with real-time access to X and a distinct, less-filtered persona.
 - [Meta AI](https://www.meta.ai) - Assistant embedded across WhatsApp, Instagram, Messenger, and Ray-Ban Meta glasses.
+- [Seb AI](https://sebaioffical.lovable.app) - Free AI chat with no sign-up; free models S1 Mini, S1, S1 Pro, S2, Coder and S3, premium S4 and S4.1, and an API with tools and reasoning supported; models trained by Seb AI Inc.
 - [Vibe](https://mistral.ai/products/vibe) - Mistral's assistant, formerly Le Chat, unifying chat, work automation, and remote coding agents.
 
 ### General-purpose agents
