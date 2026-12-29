@@ -276,6 +276,7 @@ Models and studios that generate and edit video, some with natively synchronized
 - [Kling](https://kling.kuaishou.com) - Kuaishou's video model with long-duration generations and strong motion coherence.
 - [Pika](https://pika.art) - Generative video app with effects-driven editing and social sharing.
 - [Runway](https://runwayml.com) - Video model suite and editor used in film and advertising production.
+- [SkuPop URL to Video](https://skupop.app/url-to-video) - Turns a public product page into three finished 15-second video ads with different openings for TikTok and Meta.
 - [Veo](https://deepmind.google/models/veo) - Google DeepMind's video model producing high-resolution clips with natively generated synchronized audio.
 
 ### Audio and music
