@@ -585,3 +585,4 @@ Forums and subreddits where AI builders and enthusiasts share and discuss.
 - [r/OpenAI](https://www.reddit.com/r/OpenAI) - Community tracking OpenAI's models, products, and announcements.
 - [r/singularity](https://www.reddit.com/r/singularity) - High-traffic subreddit debating AGI progress and frontier AI news.
 - [r/StableDiffusion](https://www.reddit.com/r/StableDiffusion) - Hub for open image-generation models, workflows, and tooling.
+- [Vibe Coders Club](https://www.skool.com/vibe-coders-club-7300) - Free Skool community for building apps with AI, with courses on Cursor, Codex and vibe coding skills.
