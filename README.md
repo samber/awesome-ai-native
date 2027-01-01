@@ -186,6 +186,7 @@ Assistants that record, transcribe, and summarize meetings, then draft the follo
 - [Fireflies](https://fireflies.ai) - Meeting assistant that records, transcribes, and answers questions across a team's call history.
 - [Granola](https://www.granola.ai) - Notepad that listens to your meetings and turns your rough notes into structured summaries.
 - [Otter](https://otter.ai) - Live transcription and meeting summaries with a chat interface over meeting history.
+- [Panawe](https://panawe.com) - Dictation app that types cleaned-up text into any app and writes meeting notes without a bot in the call.
 - [Plaud](https://www.plaud.ai) - Pocket voice recorder and app that transcribes calls and in-person conversations into summaries and mind maps.
 - [Wispr Flow](https://wisprflow.ai) - AI dictation app that turns speech into polished text in any app, powered by its own Canto speech model.
 
