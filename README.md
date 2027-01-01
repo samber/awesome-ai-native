@@ -409,6 +409,7 @@ Self-hosted stacks that schedule, scale, and coordinate model serving across nod
 Proxies sitting in front of model providers to route, meter, and govern traffic.
 
 - [Edgee](https://edgee.ai) - Agent gateway that sits between coding agents and LLM providers, applying budget-driven routing, gateway-side token compression, and per-developer cost attribution across Claude Code, Codex, Cursor, and Copilot.
+- [Infron](https://infron.ai) - Routes model requests across inference providers in a specified order and lets callers restrict fallback routes.
 - [OpenRouter](https://openrouter.ai) - Unified API and marketplace routing requests across hundreds of models and providers.
 
 ### Sandboxes
