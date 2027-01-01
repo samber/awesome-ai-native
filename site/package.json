@@ -9,6 +9,6 @@
   },
   "dependencies": {
     "astro": "^7.4.7",
-    "marked": "^18.0.14"
+    "marked": "^18.4.5"
   }
 }
